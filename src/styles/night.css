@@ -1,0 +1,266 @@
+/* The display face is narrow and has no Arabic: the Arabic one is wider and taller, so it is set smaller and looser. */
+[dir='rtl'] :is(h1, h2, h3, p).font-display {
+  line-height: 1.35;
+}
+
+[dir='rtl'] h1.font-display {
+  font-size: clamp(2.25rem, 6vw, 4.5rem);
+}
+
+[dir='rtl'] :is(h2, footer p).font-display {
+  font-size: clamp(1.625rem, 3.5vw, 2.5rem);
+}
+
+/* The view from the window. Each layer of land passes at its own speed: the further, the slower. */
+.window {
+  background: linear-gradient(var(--sky-top), var(--sky-bottom) 72%);
+}
+
+.window > * {
+  position: absolute;
+}
+
+.stars {
+  inset: 0 0 35%;
+  opacity: var(--dark);
+  background-image:
+    radial-gradient(1.5px 1.5px at 20px 30px, #fff, transparent),
+    radial-gradient(1px 1px at 90px 80px, #fff, transparent),
+    radial-gradient(2px 2px at 160px 20px, #ffe3b0, transparent),
+    radial-gradient(1px 1px at 210px 110px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 260px 60px, #cfe0ff, transparent),
+    radial-gradient(1px 1px at 50px 130px, #fff, transparent);
+  background-size: 290px 160px;
+}
+
+.moon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: #fff3d6;
+  opacity: calc(0.15 + var(--dark) * 0.85);
+  box-shadow: 0 0 60px 12px rgb(255 243 214 / 25%);
+}
+
+.land,
+.town,
+.poles {
+  inset-inline: 0;
+  bottom: 0;
+}
+
+.land {
+  background: var(--hills);
+  mask-repeat: repeat-x;
+  mask-position: 0 0;
+}
+
+.far {
+  height: 58%;
+  opacity: 0.45;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='240' preserveAspectRatio='none'%3E%3Cpath d='M0 150 90 70l60 50 80-90 110 110 70-50 120 80 90-100 100 90 80-60 110 90 90-70 100 60 100-0V240H0z'/%3E%3C/svg%3E");
+  mask-size: 1200px 100%;
+  --shift: -1200px;
+  animation: pass 90s linear infinite;
+}
+
+.mid {
+  height: 38%;
+  opacity: 0.75;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='160' preserveAspectRatio='none'%3E%3Cpath d='M0 90q110-70 225-30t225 10 225-20 225 40V160H0z'/%3E%3C/svg%3E");
+  mask-size: 900px 100%;
+  --shift: -900px;
+  animation: pass 32s linear infinite;
+}
+
+.near {
+  height: 20%;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='90' preserveAspectRatio='none'%3E%3Cpath d='M0 60 20 60 28 20 36 60 60 58 70 8 80 58 96 60 104 30 112 60q120-20 240 0l10-44 10 44 26 0 8-30 8 30q150 16 286 0V90H0z'/%3E%3C/svg%3E");
+  mask-size: 700px 100%;
+  --shift: -700px;
+  animation: pass 9s linear infinite;
+  filter: brightness(0.7);
+}
+
+/* The lights of a town, on when it is dark. */
+.town {
+  height: 34%;
+  opacity: calc(var(--dark) * 1.2);
+  background-image:
+    radial-gradient(2.5px 2.5px at 60px 60%, #ffcf70, transparent),
+    radial-gradient(2px 2px at 78px 68%, #ffe3b0, transparent),
+    radial-gradient(2.5px 2.5px at 104px 62%, #ffcf70, transparent),
+    radial-gradient(2px 2px at 118px 72%, #ffb48a, transparent),
+    radial-gradient(2px 2px at 520px 60%, #ffcf70, transparent),
+    radial-gradient(3px 3px at 548px 66%, #ffe3b0, transparent),
+    radial-gradient(2px 2px at 585px 63%, #ffcf70, transparent);
+  background-size: 900px 100%;
+  --shift: -900px;
+  animation: slide 24s linear infinite;
+}
+
+.poles {
+  height: 82%;
+  background: linear-gradient(var(--hills), var(--hills)) 200px 0 / 5px 100% repeat-x;
+  background-size: 640px 100%;
+  background-image: linear-gradient(90deg, var(--hills) 5px, transparent 5px);
+  --shift: -640px;
+  animation: slide 2.6s linear infinite;
+  opacity: 0.8;
+}
+
+/* The lamp in the compartment, reflected in the glass. */
+.glass {
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 58%,
+    rgb(255 255 255 / 9%) 58% 66%,
+    transparent 66% 70%,
+    rgb(255 255 255 / 6%) 70% 73%,
+    transparent 73%
+  );
+}
+
+@keyframes pass {
+  to {
+    mask-position: var(--shift) 0;
+  }
+}
+
+@keyframes slide {
+  to {
+    background-position: var(--shift) 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .land,
+  .town,
+  .poles {
+    animation: none;
+  }
+}
+
+.night-range {
+  width: 100%;
+  height: 2.5rem;
+  appearance: none;
+  background: linear-gradient(90deg, #ffb48a, #3d3f7d 25%, #0a1130 50%, #6a5a9a 80%, #79b8e8) center / 100% 0.75rem
+    no-repeat;
+  border-radius: 1rem;
+  cursor: grab;
+  outline: none;
+}
+
+[dir='rtl'] .night-range {
+  background-image: linear-gradient(-90deg, #ffb48a, #3d3f7d 25%, #0a1130 50%, #6a5a9a 80%, #79b8e8);
+}
+
+.night-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 2.75rem;
+  height: 1.75rem;
+  border: 3px solid var(--fg);
+  border-radius: 0.625rem;
+  background: #fff3d6;
+}
+
+.night-range::-moz-range-thumb {
+  width: 2.5rem;
+  height: 1.5rem;
+  border: 3px solid var(--fg);
+  border-radius: 0.625rem;
+  background: #fff3d6;
+}
+
+.night-range:focus-visible {
+  box-shadow: 0 0 0 3px var(--ring);
+}
+
+/* A compartment, looking in from the corridor: beds on both sides of the window. */
+.room {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  gap: 0.375rem 2.75rem;
+  padding: 0.625rem;
+  border-radius: 1rem 1rem 0.375rem 0.375rem;
+  background: var(--surface-sunken);
+  box-shadow: inset 0 0 0 2px var(--border);
+}
+
+.room::before {
+  content: '';
+  position: absolute;
+  inset: 0.625rem calc(50% - 0.875rem) 45%;
+  border-radius: 0.375rem;
+  background: linear-gradient(#121c46, #6a5a9a);
+}
+
+.bed {
+  position: relative;
+  height: 2.5rem;
+  border-radius: 0.375rem;
+  border: 2px solid var(--border-strong);
+  background: var(--surface);
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+
+/* The pillow. */
+.bed::before {
+  content: '';
+  position: absolute;
+  inset-block: 22%;
+  inset-inline-start: 6%;
+  width: 24%;
+  border-radius: 0.25rem;
+  background: var(--border);
+}
+
+/* The blanket: it is pulled up over a bed that has been chosen. */
+.bed::after {
+  content: '';
+  position: absolute;
+  inset-block: 0;
+  inset-inline: 34% 0;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[dir='rtl'] .bed::after {
+  transform-origin: left;
+}
+
+.bed[aria-pressed='true'] {
+  border-color: var(--accent);
+}
+
+.bed[aria-pressed='true']::after {
+  transform: none;
+}
+
+.bed:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.bed:disabled {
+  cursor: default;
+  border-color: var(--border);
+  background: var(--border);
+}
+
+.bed:disabled::after {
+  transform: none;
+  background: var(--fg-muted);
+  opacity: 0.35;
+}
+
+.bed:focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: 2px;
+}

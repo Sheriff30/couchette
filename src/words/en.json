@@ -1,0 +1,238 @@
+{
+  "site": {
+    "name": "Couchette",
+    "description": "Night trains. Choose a berth, fall asleep in one city and wake up in another.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "trips": "My trips"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "taken": "One of those beds has just gone. The rooms are up to date again.",
+    "tooMany": "Six beds at most for one booking.",
+    "noTrain": "There is no train on that night.",
+    "noBed": "Choose a bed first.",
+    "enough": "That’s a lot of bookings for one day. Try again tomorrow.",
+    "tooLate": "It’s too late to cancel: the train leaves today."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "lines": "Where we go",
+    "board": "A night on board"
+  },
+  "city": {
+    "berlin": "Berlin",
+    "leipzig": "Leipzig",
+    "nuremberg": "Nuremberg",
+    "innsbruck": "Innsbruck",
+    "verona": "Verona",
+    "venice": "Venice",
+    "stockholm": "Stockholm",
+    "malmo": "Malmö",
+    "hamburg": "Hamburg",
+    "vienna": "Vienna",
+    "budapest": "Budapest",
+    "belgrade": "Belgrade",
+    "sofia": "Sofia",
+    "paris": "Paris",
+    "bordeaux": "Bordeaux",
+    "burgos": "Burgos",
+    "madrid": "Madrid",
+    "cairo": "Cairo",
+    "minya": "Minya",
+    "asyut": "Asyut",
+    "luxor": "Luxor",
+    "aswan": "Aswan",
+    "istanbul": "Istanbul",
+    "edirne": "Edirne",
+    "plovdiv": "Plovdiv"
+  },
+  "home": {
+    "title": "Sleep through the distance",
+    "text": "Get on after dinner. Lie down. Somewhere a border goes by. Get off in time for coffee.",
+    "lines": "Where we go",
+    "pair": "Trains {a} and {b}, every night",
+    "from": "Beds from {money}",
+    "rooms": "Three ways to lie down"
+  },
+  "window": {
+    "between": "Between {last} and {next}",
+    "arrived": "Good morning, {city}",
+    "train": "{name}, train {number}",
+    "pull": "Pull through the night"
+  },
+  "search": {
+    "from": "From",
+    "to": "To",
+    "on": "Night of",
+    "go": "Find a bed",
+    "swap": "The other way round"
+  },
+  "kind": {
+    "six": {
+      "name": "Six in a room",
+      "text": "Three beds on each side, a blanket, a pillow, and usually somebody with good stories."
+    },
+    "four": {
+      "name": "Four in a room",
+      "text": "Two on each side. You can sit up, read, and pretend not to know each other."
+    },
+    "cabin": {
+      "name": "A cabin for two",
+      "text": "Your own door, your own basin, and real sheets. Book both beds to have it to yourself."
+    }
+  },
+  "trains": {
+    "title": "Trains",
+    "heading": "{from} to {to}",
+    "days": "Other nights",
+    "asleep": "{hours} h {minutes} min on board",
+    "free": "No beds left | One bed left | {count} beds left",
+    "none": "No direct train there",
+    "noneText": "Choose another city above. Every place in the list is one night away."
+  },
+  "berth": {
+    "title": "Pick your bed",
+    "kinds": "Kind of room",
+    "name": "Coach {coach}, room {room}, {level} bed",
+    "gone": "{bed}, taken",
+    "room": "Room {room}",
+    "lower": "lower",
+    "middle": "middle",
+    "upper": "upper",
+    "choose": "Press a bed to choose it. Grey ones are taken."
+  },
+  "breakfast": {
+    "warm": "Warm: eggs, bread, coffee",
+    "cold": "Cold: bread, jam, tea",
+    "none": "No breakfast"
+  },
+  "book": {
+    "name": "Name on the ticket",
+    "breakfast": "Breakfast, for each bed",
+    "wake": "Knock on my door at {time}, half an hour before my stop",
+    "total": "Total",
+    "submit": "Choose a bed first | Book this bed | Book these {count} beds",
+    "pay": "You pay the conductor. Nothing is charged here."
+  },
+  "trips": {
+    "title": "My trips",
+    "open": "My trips, none | My trips, one | My trips, {count}",
+    "empty": "No nights booked",
+    "emptyText": "Choose a city, and wake up in it.",
+    "start": "Find a train",
+    "beds": "No beds | One bed | {count} beds",
+    "yourBeds": "Your beds",
+    "done": "Your bed is made. Show this to the conductor when you get on.",
+    "night": "Night of",
+    "name": "Name",
+    "breakfast": "Breakfast",
+    "wake": "Wake-up",
+    "wakeAt": "A knock at {time}",
+    "wakeNo": "Let me sleep",
+    "qr": "QR code of this ticket",
+    "paid": "{money} to pay on board",
+    "cancel": "Cancel this trip",
+    "cancelTitle": "Cancel this trip?",
+    "cancelText": "The beds go back on sale straight away.",
+    "cancelYes": "Cancel the trip"
+  },
+  "board": {
+    "title": "What happens between dinner and breakfast",
+    "text": "Nothing much. That’s the point. Here is how the hours usually go.",
+    "h19": {
+      "time": "19:00",
+      "title": "Getting on",
+      "text": "The doors open half an hour before we leave. Your bed number is on the ticket; the conductor will find it with you."
+    },
+    "h20": {
+      "time": "20:30",
+      "title": "Soup in the middle coach",
+      "text": "The dining car stays open until eleven. Two soups, one stew, and a window for every table."
+    },
+    "h22": {
+      "time": "22:30",
+      "title": "The beds come down",
+      "text": "Sheets, a blanket and a pillow are folded on yours. The lights in the corridor turn blue."
+    },
+    "h03": {
+      "time": "03:00",
+      "title": "A border, probably",
+      "text": "We keep your papers at the front so that nobody has to wake you."
+    },
+    "h06": {
+      "time": "06:30",
+      "title": "A knock",
+      "text": "Only if you asked for one. Half an hour before your stop, and quietly."
+    },
+    "h07": {
+      "time": "07:15",
+      "title": "Breakfast in bed",
+      "text": "It comes to your room. The view is different from the one you went to sleep with."
+    }
+  },
+  "footer": {
+    "last": "Good night. See you in another country.",
+    "sample": "A sample railway: the trains are invented and no money is taken."
+  }
+}
